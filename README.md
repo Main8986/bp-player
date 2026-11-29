@@ -29,3 +29,11 @@ published here.
 
 BP PLAYER is an independent client and is not affiliated with, endorsed by, or
 sponsored by Emby LLC.
+
+BP PLAYER uses Trakt but is not endorsed or certified by Trakt.
+
+## Trakt notice
+
+BP PLAYER uses Trakt but is not endorsed or certified by Trakt. Trakt is a
+trademark of Trakt LLC. Trakt integration is optional and is activated only by
+signing in with your own Trakt account.
