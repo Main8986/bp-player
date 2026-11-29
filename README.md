@@ -23,7 +23,9 @@ advertising SDKs. Full text: [privacy.html](docs/privacy.html).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+The documents and landing page in this repository are released under the MIT
+License — see [LICENSE](LICENSE). The BP PLAYER application source is not
+published here.
 
 BP PLAYER is an independent client and is not affiliated with, endorsed by, or
 sponsored by Emby LLC.
