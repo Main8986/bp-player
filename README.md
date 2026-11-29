@@ -2,9 +2,10 @@
 
 A media player client for Emby-compatible home media servers. Android — phone, tablet, TV.
 
-- Home page: https://Main8986.github.io/bp-player/
-- Privacy policy: https://Main8986.github.io/bp-player/privacy.html
-- Terms of service: https://Main8986.github.io/bp-player/terms.html
+- Home page: https://bp-player.bp-player-app.workers.dev/
+- Privacy policy: https://bp-player.bp-player-app.workers.dev/privacy
+- Terms of service: https://bp-player.bp-player-app.workers.dev/terms
+- Trakt notice: https://bp-player.bp-player-app.workers.dev/trakt-notice
 
 ## What this repository is
 
