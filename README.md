@@ -1,0 +1,29 @@
+# BP PLAYER
+
+A media player client for Emby-compatible home media servers. Android — phone, tablet, TV.
+
+- Home page: https://Main8986.github.io/bp-player/
+- Privacy policy: https://Main8986.github.io/bp-player/privacy.html
+- Terms of service: https://Main8986.github.io/bp-player/terms.html
+
+## What this repository is
+
+This repository hosts the public landing page and legal documents for BP PLAYER
+(under `docs/`, served by GitHub Pages) and the release channel for the
+application binaries.
+
+BP PLAYER hosts no media, distributes no content and provides no catalogue of
+its own. It connects only to a media server that the user already runs and owns.
+
+## Privacy
+
+The app stores the server address, username and access token locally on the
+device. Nothing is sent to the developer. No analytics, no tracking, no
+advertising SDKs. Full text: [privacy.html](docs/privacy.html).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+BP PLAYER is an independent client and is not affiliated with, endorsed by, or
+sponsored by Emby LLC.
